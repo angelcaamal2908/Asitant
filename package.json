@@ -1,0 +1,13 @@
+{
+  "name": "jarvis-alexa-skill",
+  "version": "1.0.0",
+  "description": "Alexa Skill estilo J.A.R.V.I.S. con Gemini y APL para Echo Show",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.1.2",
+    "express": "^4.19.2"
+  }
+}
